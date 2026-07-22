@@ -1,0 +1,12 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.06",
+        "--model", "models/Qwen3.5-0.8B",
+        "--enable-auto-tool-choice",
+        "--reasoning-parser", "qwen3",
+        "--tool-call-parser", "qwen3_coder",
+        "--served-model-name", "qwen3.5-0.8b",
+        "--language-model-only",
+        "--max-model-len", "4096"
+    ]
+}

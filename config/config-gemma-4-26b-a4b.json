@@ -1,0 +1,11 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.92",
+        "--model", "models/gemma-4-26B-A4B-it",
+        "--enable-auto-tool-choice",
+        "--tool-call-parser", "gemma4",
+        "--reasoning-parser", "gemma4",
+        "--served-model-name", "gemma-4-26b-a4b",
+        "--language_model_only"
+    ]
+}
